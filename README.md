@@ -1,2 +1,2 @@
 # TrackSnap
-Windows audio recorder with pause on silence.
+Windows audio recorder with automatic stop after silence.
